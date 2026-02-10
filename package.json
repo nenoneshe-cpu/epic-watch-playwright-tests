@@ -1,0 +1,27 @@
+{
+  "name": "epic-watch-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for Epic Watch Netflix Clone",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:login": "playwright test tests/loginPageTests.spec.ts",
+    "test:e2e": "playwright test tests/endToEndTests.spec.ts",
+    "test:report": "playwright show-report",
+    "test:mobile": "playwright test --project=mobile"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "netflix-clone"
+  ],
+  "author": "Epic Watch Team",
+  "license": "MIT"
+}
