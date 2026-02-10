@@ -41,7 +41,7 @@ test.describe('End-to-End Flows', () => {
     await loginPage.verifySignInButtonVisible();
   });
 
-  test('switching between movies', async ({ homePage, playerPage }) => {
+  test('Switching between movies', async ({ homePage, playerPage }) => {
     await homePage.verifyOnHomePage();
     await homePage.verifyMovieBigBuckBunnyCardElementsAndText(5000);
     await homePage.clickBigBuckBunnyMovie();

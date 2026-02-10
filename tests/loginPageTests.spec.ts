@@ -12,15 +12,9 @@ test.describe('Login Feature Tests', () => {
 
    test('Verify login components', async () => {
     await loginPage.verifyUrlOnLoginPage();
-    await loginPage.fillEmail('user@test.com');
-    await loginPage.fillPassword('Password123');
-    await loginPage.clickSignIn();
-    await loginPage.waitForURL('**/home.html', 5000);
-    expect(loginPage.getUrl()).toContain('home.html');
-    const isLoggedIn = await loginPage.getLocalStorage('isLoggedIn');
-    expect(isLoggedIn).toBe('true');
-    const loggedUser = await loginPage.getLocalStorage('loggedUser');
-    expect(loggedUser).toBe('user@test.com');
+    await loginPage.verifyEmailFieldVisible();
+    await loginPage.verifyPasswordFieldVisible();
+    await loginPage.verifySignInButtonVisible();    
   });
 
   test('Successful Login(Email Access)', async () => {
